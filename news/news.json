@@ -1,4 +1,19 @@
 {
   "schemaVersion": 1,
-  "items": []
+  "items": [
+    {
+      "title": "Boas-vindas à Enseada Hype",
+      "summary": "Um novo horizonte, muitas criaturas para encontrar e uma comunidade pronta para receber você.",
+      "content": "Bem-vindo à Enseada Hype.\n\nPrepare seu time, explore o mundo Cobblemon e descubra cada canto no seu ritmo. Sempre há um caminho diferente para seguir e uma nova história para construir.\n\nAbra o Hype Cobblemon, escolha sua conta e comece sua próxima jornada.",
+      "publishedAt": "2026-12-01T11:55:00-03:00",
+      "image": "images/boas-vindas-enseada-hype.webp"
+    },
+    {
+      "title": "Acompanhe o que acontece na Enseada",
+      "summary": "Novidades do servidor agora aparecem direto na Home do Hype Cobblemon.",
+      "content": "As novidades da Enseada têm um espaço próprio na Home do Hype Cobblemon.\n\nAbra um destaque para ler a publicação completa e veja também as atualizações do launcher no mesmo lugar. Assim, você confere o que há de novo antes de entrar no jogo.",
+      "publishedAt": "2026-12-01T11:40:00-03:00",
+      "image": "images/novidades-da-enseada.webp"
+    }
+  ]
 }
