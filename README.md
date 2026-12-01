@@ -1,5 +1,10 @@
-﻿# Atualizações do Hype Cobblemon Launcher
+# Hype Cobblemon Update
 
-Este repositório público distribui os instaladores e manifestos usados pelo atualizador do launcher oficial.
+Repositório público usado pelo launcher Hype Cobblemon.
 
-Para baixar uma versão manualmente, acesse [Releases](https://github.com/hypecobblemon/HeliosLauncher-Updates/releases). As atualizações também podem ser instaladas pelo próprio launcher.
+- [`distribution.json`](https://github.com/hypecobblemon/Hype-Cobblemon-Update/blob/main/distribution.json): servidores, módulos e presença.
+- [Releases](https://github.com/hypecobblemon/Hype-Cobblemon-Update/releases): instaladores e manifestos de atualização do launcher.
+
+O launcher lê a configuração em:
+
+`https://raw.githubusercontent.com/hypecobblemon/Hype-Cobblemon-Update/main/distribution.json`
